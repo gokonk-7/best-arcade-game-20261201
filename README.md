@@ -25,7 +25,7 @@ Collect orbs to score. Chain pickups quickly to raise the combo multiplier.
 Skim past a shard without touching it for a near-miss bonus. Touching a shard
 costs a life and clears your combo.
 
-## Run it
+## Run
 
 Serve `game/` with any static server and open `game/index.html`, for example:
 
@@ -52,3 +52,7 @@ WebAudio bleeps generated in code.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
